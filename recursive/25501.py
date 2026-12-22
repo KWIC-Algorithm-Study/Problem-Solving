@@ -12,3 +12,4 @@ for i in range(n):
     x=input()
     cnt=1
     print(*ispal(0,len(x)-1,x))
+    
